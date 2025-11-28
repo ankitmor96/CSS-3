@@ -1,0 +1,33 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+   margin: 100px;
+}
+.heading::before{
+content:"🙏";
+}
+
+.btn{
+margin: 50px;
+position: relative;
+font-size: 30px;
+border-radius: 5px;
+color: blue;
+background-color: red;
+}
+
+
+
+.btn::after{
+color: brown;
+margin: 50px;
+position: absolute;
+font-size: 50px;
+border-radius: 5px;
+content:"NEW";   
+color: aquamarine;
+background-color: yellow; 
+}

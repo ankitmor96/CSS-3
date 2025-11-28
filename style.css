@@ -1,0 +1,30 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.text{
+    font-family:"poppins"sans-serif;
+    font-size: 100px;
+    font-weight: 500px;
+    font-style: normal;
+     text-align: center;
+     text-transform: none;
+     color: blue;
+
+}
+.para{
+     letter-spacing:normal ;
+     word-spacing: 5;
+     line-height: normal;
+}
+body{
+    margin: 100px;
+}
+a{
+ color: red;
+}
+ul{
+    list-style: none;
+}
+    
